@@ -1,5 +1,6 @@
 # 💫 About Me:
-Saya adalah seorang web developer full stack dan juga seorang data scientist.
+🚀 Full Stack Developer & Data Scientist  
+Membangun aplikasi web modern, mengeksplorasi machine learning, dan menciptakan solusi berbasis AI menggunakan Laravel, React, Python, dan berbagai teknologi modern lainnya.
 
 
 ## 🌐 Socials:
